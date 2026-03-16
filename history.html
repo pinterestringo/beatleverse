@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beatleverse | History</title>
+    <link rel="stylesheet" href="beatles.css">
+    <link rel="icon" type="image/png" href="images/Favicon.jpg">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">
+            <a href="index.html"><img src="images/The_Beatleverse-_Logo-removebg-preview.png" alt="Beatleverse Logo"></a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="history.html" class="active">History</a></li>
+                <li><a href="gear.html">Gear & Sound</a></li>
+                <li><a href="gallery.html">Media Gallery</a></li>
+                <li><a href="funfacts.html">Fun Facts & Trivia</a></li>
+                <li><a href="influence.html">Influence</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="sub-hero history-hero">
+        <h1>The Beatles: A Timeline</h1>
+        <p>From Liverpool beginnings to global legacy.</p>
+    </section>
+
+<!-- TIMELINE -->
+<section class="timeline">
+
+    <div class="timeline-item left">
+        <div class="timeline-year">1957</div>
+        <div class="timeline-content fade-in">
+            <img src="images/cavern_club.jpg" alt="Cavern Club" class="timeline-img">
+            <h2>The Quarrymen</h2>
+            <p>John Lennon forms The Quarrymen. Paul joins soon after, followed by George. They start off at the infamous "Cavern Club" in Liverpool.</p>
+        </div>
+    </div>
+
+    <div class="timeline-item right">
+        <div class="timeline-year">1962</div>
+        <div class="timeline-content fade-in">
+            <img src="images/1962.jpg" alt="1962" class="timeline-img">
+            <h2>The Beatles Are Born</h2>
+            <p>Ringo joins. The Beatles sign with EMI and release their first single, “Love Me Do”.</p>
+        </div>
+    </div>
+
+    <div class="timeline-item left">
+        <div class="timeline-year">1964</div>
+        <div class="timeline-content fade-in">
+            <img src="images/beatlemania.jpg" alt="Beatlemania" class="timeline-img">
+            <h2>Beatlemania</h2>
+            <p>The band appears on the Ed Sullivan Show, launching their international rise.</p>
+        </div>
+    </div>
+
+    <div class="timeline-item right">
+        <div class="timeline-year">1967</div>
+        <div class="timeline-content fade-in">
+            <img src="images/sgt_peppers.jpg" alt="Sgt. Pepper" class="timeline-img">
+            <h2>Sgt. Pepper Era</h2>
+            <p>A major shift in experimentation, sound design, and cultural impact.</p>
+        </div>
+    </div>
+
+    <div class="timeline-item left">
+        <div class="timeline-year">1969</div>
+        <div class="timeline-content fade-in">
+            <img src="images/abbey_road.jpg" alt="Abbey Road" class="timeline-img">
+            <h2>Abbey Road</h2>
+            <p>The band records one of their greatest works, known for the iconic crosswalk photo.</p>
+        </div>
+    </div>
+
+    <div class="timeline-item right">
+        <div class="timeline-year">1970</div>
+        <div class="timeline-content fade-in">
+            <img src="images/end.jpg" alt="The End" class="timeline-img">
+            <h2>The End of an Era</h2>
+            <p>The Beatles officially part ways, beginning their solo careers.</p>
+        </div>
+    </div>
+
+</section>
+
+
+    <!-- FOOTER -->
+
+    <footer class="site-footer">
+  <div class="footer-container">
+
+    <div class="footer-about">
+      <h3>Beatleverse</h3>
+      <p>A retro-modern fan space celebrating the music, history, and sound of The Beatles.</p>
+    </div>
+
+    <nav class="footer-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="history.html">History</a></li>
+        <li><a href="gear.html">Gear</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="funfacts.html">Facts</a></li>
+        <li><a href="influence.html">Influence</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="footer-extra">
+      <p>© 2025 Beatleverse · All Rights Reserved · A Web Project by Hana D. · Last Updated: Dec 2025</p>
+      <a href="mailto:hana.dauti@baruchmail.cuny.edu">Contact Webmaster</a>
+    </div>
+
+  </div>
+</footer>
+    <!-- SCROLLING ANIMATION FOR INTERACTIVITY -->
+<script>
+document.addEventListener("scroll", () => {
+    document.querySelectorAll(".fade-in").forEach(item => {
+        let rect = item.getBoundingClientRect();
+        if (rect.top < window.innerHeight - 100) {
+            item.classList.add("visible");
+        }
+    });
+});
+</script>
+
+<a href="#" class="top-btn">↑</a>
+
+</body>
+</html>

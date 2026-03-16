@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beatleverse | Media Gallery</title>
+    <link rel="stylesheet" href="beatles.css">
+    <link rel="icon" type="image/png" href="images/Favicon.jpg">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">
+            <a href="index.html"><img src="images/The_Beatleverse-_Logo-removebg-preview.png" alt="Beatleverse Logo"></a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="history.html">History</a></li>
+                <li><a href="gear.html">Gear & Sound</a></li>
+                <li><a href="gallery.html" class="active">Media Gallery</a></li>
+                <li><a href="funfacts.html">Fun Facts & Trivia</a></li>
+                <li><a href="influence.html">Influence</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- SIMPLE HERO -->
+<section class="sub-hero history-hero">
+    <h1>Media Gallery</h1>
+</section>
+
+
+
+    <!-- CLEAN GRID GALLERY -->
+    <section class="simple-gallery">
+        <img src="images/gallery1.jpg" class="gallery-photo" alt="Beetle">
+        <img src="images/gallery2.jpg" class="gallery-photo" alt="Bus">
+        <img src="images/gallery3.jpg" class="gallery-photo" alt="Statue">
+        <img src="images/gallery4.jpg" class="gallery-photo" alt="Abbey Road Studios">
+        <img src="images/gallery5.jpg" class="gallery-photo" alt="Abbey Road">
+        <img src="images/gallery6.jpg" class="gallery-photo" alt="Penny Lane">
+        <img src="images/gallery7.jpg" class="gallery-photo" alt="Paul McCartney">
+        <img src="images/gallery8.jpg" class="gallery-photo" alt="Imagine NYC">
+    </section>
+
+    <!-- LIGHTBOX WITH ARROWS -->
+    <div id="lightbox" class="lightbox">
+  <button class="lightbox-close">&times;</button>
+  <button class="arrow left" id="prevPic">&#10094;</button>
+  <img id="lightbox-img" src="">
+  <button class="arrow right" id="nextPic">&#10095;</button>
+</div>
+
+
+    <!-- FOOTER -->
+
+    <footer class="site-footer">
+  <div class="footer-container">
+
+    <div class="footer-about">
+      <h3>Beatleverse</h3>
+      <p>A retro-modern fan space celebrating the music, history, and sound of The Beatles.</p>
+    </div>
+
+    <nav class="footer-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="history.html">History</a></li>
+        <li><a href="gear.html">Gear</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="funfacts.html">Facts</a></li>
+        <li><a href="influence.html">Influence</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="footer-extra">
+      <p>© 2025 Beatleverse · All Rights Reserved · A Web Project by Hana D. · Last Updated: Dec 2025</p>
+      <a href="mailto:hana.dauti@baruchmail.cuny.edu">Contact Webmaster</a>
+    </div>
+
+  </div>
+</footer>
+    <!-- SCRIPT -->
+    <script>
+        const gallery = Array.from(document.querySelectorAll(".gallery-photo"));
+        const lightbox = document.getElementById("lightbox");
+        const lightImg = document.getElementById("lightbox-img");
+
+        let currentIndex = 0;
+
+        gallery.forEach((photo, index) => {
+            photo.addEventListener("click", () => {
+                currentIndex = index;
+                showImage();
+                lightbox.classList.add("open");
+            });
+        });
+
+        function showImage() {
+            lightImg.src = gallery[currentIndex].src;
+        }
+
+        document.getElementById("prevPic").onclick = () => {
+            currentIndex = (currentIndex - 1 + gallery.length) % gallery.length;
+            showImage();
+        };
+
+        document.getElementById("nextPic").onclick = () => {
+            currentIndex = (currentIndex + 1) % gallery.length;
+            showImage();
+        };
+
+        lightbox.addEventListener("click", (e) => {
+            if (e.target === lightbox) lightbox.classList.remove("open");
+        });
+
+        document.querySelector(".lightbox-close").onclick = () => {
+        lightbox.classList.remove("open");
+        };
+    </script>
+
+<a href="#" class="top-btn">↑</a>
+
+</body>
+</html>

@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beatleverse | Fun Facts & Trivia</title>
+    <link rel="stylesheet" href="beatles.css">
+    <link rel="icon" type="image/png" href="images/Favicon.jpg">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">
+            <a href="index.html"><img src="images/The_Beatleverse-_Logo-removebg-preview.png" alt="Beatleverse Logo"></a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="history.html">History</a></li>
+                <li><a href="gear.html">Gear & Sound</a></li>
+                <li><a href="gallery.html">Media Gallery</a></li>
+                <li><a href="funfacts.html" class="active">Fun Facts & Trivia</a></li>
+                <li><a href="influence.html">Influence</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="simple-hero">
+        <h1>Fun Facts & Trivia</h1>
+        <p>Discover little-known stories and test your Beatles knowledge.</p>
+    </section>
+
+<!-- FUN FACTS FLIP CARDS -->
+<section class="funfacts-section">
+    <h2 class="section-title">Fun Facts</h2>
+
+    <div class="funfacts-grid">
+
+        <div class="flip-card">
+            <div class="flip-inner">
+                <div class="flip-front"><p>Fact #1</p></div>
+                <div class="flip-back">
+                    <p>“Yesterday” originally had placeholder lyrics: “Scrambled eggs, oh baby how I love your legs.”</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="flip-card">
+            <div class="flip-inner">
+                <div class="flip-front"><p>Fact #2</p></div>
+                <div class="flip-back">
+                    <p>Ringo’s real name is Richard Starkey. “Ringo” came from the rings he wore.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="flip-card">
+            <div class="flip-inner">
+                <div class="flip-front"><p>Fact #3</p></div>
+                <div class="flip-back">
+                    <p>The Beatles used a harmonium on “We Can Work It Out,” unusual for rock bands then.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="flip-card">
+            <div class="flip-inner">
+                <div class="flip-front"><p>Fact #4</p></div>
+                <div class="flip-back">
+                    <p>John and Paul wrote over 300 songs together during the Beatles' career.</p>
+                </div>
+            </div>
+        </div>
+
+    
+        <div class="flip-card">
+            <div class="flip-inner">
+                <div class="flip-front"><p>Fact #5</p></div>
+                <div class="flip-back">
+                    <p>George Harrison was the first Beatle to release a solo #1 song (“My Sweet Lord”).</p>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="flip-card">
+            <div class="flip-inner">
+                <div class="flip-front"><p>Fact #6</p></div>
+                <div class="flip-back">
+                    <p>The opening chord of “A Hard Day’s Night” is still debated by musicians today.</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- TRIVIA QUIZ -->
+<section class="trivia-section">
+    <h2 class="section-title">Trivia Quiz</h2>
+
+    <div class="trivia-card">
+        <p class="question">1. Which city are The Beatles from?</p>
+        <button class="answer-btn" data-answer="correct">Liverpool</button>
+        <button class="answer-btn">Manchester</button>
+        <button class="answer-btn">London</button>
+    </div>
+
+    <div class="trivia-card">
+        <p class="question">2. Who was the last member to join the band?</p>
+        <button class="answer-btn">George Harrison</button>
+        <button class="answer-btn" data-answer="correct">Ringo Starr</button>
+        <button class="answer-btn">Paul McCartney</button>
+    </div>
+
+    <div class="trivia-card">
+        <p class="question">3. What album has the iconic crosswalk cover?</p>
+        <button class="answer-btn">Let It Be</button>
+        <button class="answer-btn">Revolver</button>
+        <button class="answer-btn" data-answer="correct">Abbey Road</button>
+    </div>
+
+    <div class="trivia-card">
+    <p class="question">4. Which Beatles song was the first to feature a sitar?</p>
+    <button class="answer-btn" data-answer="correct">Norwegian Wood</button>
+    <button class="answer-btn">Here Comes the Sun</button>
+    <button class="answer-btn">Eleanor Rigby</button>
+    </div>
+
+
+</section>
+
+
+    <!-- FOOTER -->
+
+    <footer class="site-footer">
+  <div class="footer-container">
+
+    <div class="footer-about">
+      <h3>Beatleverse</h3>
+      <p>A retro-modern fan space celebrating the music, history, and sound of The Beatles.</p>
+    </div>
+
+    <nav class="footer-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="history.html">History</a></li>
+        <li><a href="gear.html">Gear</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="funfacts.html">Facts</a></li>
+        <li><a href="influence.html">Influence</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="footer-extra">
+      <p>© 2025 Beatleverse · All Rights Reserved · A Web Project by Hana D. · Last Updated: Dec 2025</p>
+      <a href="mailto:hana.dauti@baruchmail.cuny.edu">Contact Webmaster</a>
+    </div>
+
+  </div>
+</footer>
+    <!-- JS -->
+    <script>
+        // Trivia buttons
+        document.querySelectorAll(".answer-btn").forEach(btn => {
+            btn.addEventListener("click", () => {
+                if (btn.dataset.answer === "correct") {
+                    btn.style.background = "#4CAF50";
+                    btn.style.color = "white";
+                } else {
+                    btn.style.background = "#bb2222";
+                    btn.style.color = "white";
+                }
+            });
+        });
+    </script>
+
+<a href="#" class="top-btn">↑</a>
+
+</body>
+</html>

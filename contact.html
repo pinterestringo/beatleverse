@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beatleverse | Contact</title>
+    <link rel="stylesheet" href="beatles.css">
+    <link rel="icon" type="image/png" href="images/Favicon.jpg">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">
+            <a href="index.html"><img src="images/The_Beatleverse-_Logo-removebg-preview.png" alt="Beatleverse Logo"></a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="history.html">History</a></li>
+                <li><a href="gear.html">Gear & Sound</a></li>
+                <li><a href="gallery.html">Media Gallery</a></li>
+                <li><a href="funfacts.html">Fun Facts & Trivia</a></li>
+                <li><a href="influence.html">Influence</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="simple-hero">
+        <h1>Contact Us</h1>
+        <p>Have a question, memory, or fan story to share?</p>
+    </section>
+
+    <!-- CONTACT FORM -->
+    <section class="contact-wrapper">
+
+        <form class="contact-form" id="contactForm" action="thankyou.html" method="GET">
+
+            <h2>Reach Out</h2>
+
+            <label for="name">Full Name *</label>
+            <input type="text" id="name" name="name" required placeholder="e.g., Ringo Starr">
+            <span class="error-message" id="name-error"></span>
+
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" name="email" required placeholder="e.g., examplemail@mail.com">
+            <span class="error-message" id="email-error"></span>
+
+            <label for="message">Message *</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+            <span class="error-message" id="message-error"></span>
+
+            <!-- FAN SUBMISSION -->
+            <label for="submission">Fan Submission (optional)</label>
+            <textarea id="submission" name="submission" rows="4" placeholder="Share a memory, story, or fun fact…"></textarea>
+
+            <!-- NEWSLETTER SIGNUP -->
+            <div class="newsletter-row">
+    <input type="checkbox" id="newsletter" name="newsletter">
+    <label for="newsletter">Sign me up for the Beatleverse newsletter!</label>
+</div>
+
+
+            <button type="submit" class="submit-btn">Send</button>
+        </form>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer class="site-footer">
+  <div class="footer-container">
+
+    <div class="footer-about">
+      <h3>Beatleverse</h3>
+      <p>A retro-modern fan space celebrating the music, history, and sound of The Beatles.</p>
+    </div>
+
+    <nav class="footer-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="history.html">History</a></li>
+        <li><a href="gear.html">Gear</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="funfacts.html">Facts</a></li>
+        <li><a href="influence.html">Influence</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="footer-extra">
+      <p>© 2025 Beatleverse · All Rights Reserved · A Web Project by Hana D. · Last Updated: Dec 2025</p>
+      <a href="mailto:hana.dauti@baruchmail.cuny.edu">Contact Webmaster</a>
+    </div>
+
+  </div>
+</footer>
+    <!-- JS VALIDATION-->
+<script>
+const fields = [
+    { id: "name", errorId: "name-error", type: "text" },
+    { id: "email", errorId: "email-error", type: "email" },
+    { id: "message", errorId: "message-error", type: "text" }
+];
+
+fields.forEach(field => {
+    const inputEl = document.getElementById(field.id);
+    const errorEl = document.getElementById(field.errorId);
+
+    inputEl.addEventListener("input", () => {
+
+        let value = inputEl.value.trim();
+
+        // Validation Logic
+        if (value === "") {
+            inputEl.classList.add("error");
+            inputEl.classList.remove("valid");
+            errorEl.textContent = "This field is required.";
+        } 
+        else if (field.type === "email" && !/^\S+@\S+\.\S+$/.test(value)) {
+            inputEl.classList.add("error");
+            inputEl.classList.remove("valid");
+            errorEl.textContent = "Please enter a valid email address.";
+        }
+        else {
+            inputEl.classList.remove("error");
+            inputEl.classList.add("valid");
+            errorEl.textContent = "";
+        }
+    });
+});
+
+// Prevent submission if any field is still invalid
+document.getElementById("contactForm").addEventListener("submit", function(e) {
+    const invalid = document.querySelector(".error");
+    if (invalid) {
+        e.preventDefault();
+        alert("Please fix the highlighted fields before submitting.");
+    }
+});
+</script>
+
+<a href="#" class="top-btn">↑</a>
+
+</body>
+</html>
